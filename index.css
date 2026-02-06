@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  animation: fadeIn 2s ease;
+}
+
+.card h1 {
+  color: #e6005c;
+}
+
+.card p {
+  font-size: 18px;
+  color: #333;
+}
+
+.card span {
+  color: #e6005c;
+  font-weight: bold;
+}
+
+/* Rose */
+.rose-container {
+  position: absolute;
+  top: 15%;
+}
+
+.rose {
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, #ff004f, #b3003b);
+  border-radius: 50%;
+  animation: bloom 4s infinite alternate;
+}
+
+/* Hearts */
+.hearts span {
+  position: absolute;
+  color: red;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+}
+
+/* Animations */
+@keyframes bloom {
+  0% { transform: scale(0.8); }
+  100% { transform: scale(1.2); }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
